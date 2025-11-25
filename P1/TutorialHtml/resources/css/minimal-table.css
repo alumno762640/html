@@ -1,0 +1,86 @@
+html {
+  font-family: sans-serif;
+}
+
+table {
+  border-collapse: collapse;
+  border: 2px solid rgb(200,200,200);
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+}
+
+td, th {
+  border: 1px solid rgb(190,190,190);
+  padding: 10px 20px;
+}
+
+th {
+  background-color: rgb(235,235,235);
+}
+
+td {
+  text-align: center;
+}
+
+tr:nth-child(even){
+  background-color: rgb(250,250,250);
+}
+
+tr:nth-child(odd) {
+  background-color: rgb(245,245,245);
+}
+
+caption {
+  padding: 10px;
+  background:white;}
+
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  
+}
+.hora {
+  background:#fff3a3;
+
+}
+.tabla th, .tabla td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  vertical-align: middle;
+}
+
+.titulo {
+  background:#fff3a3;
+  font-size: 1.5em;
+  color: #0077b6;
+}
+
+.recreo {
+  font-weight: bold;
+}
+
+/* Primera letra grande y mayúscula */
+.capital::first-letter {
+  text-transform: uppercase;
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+/* Colores de materias */
+.iso { background: #ffad60; }
+.lmsg { background: #d1a7ff; }
+.fh { background: #7dc3ff; }
+.gbd { background: #fff3a3; }
+.ingles { background: #a3ffb1; }
+.ipe { background: #7eb3ff; }
+.dasp { background: #d6c78f; }
+.par { background: #f4a2a2; }
+.sasp { background: #ffb6c1; }
+.pima { background: #7ee5d1; }
+
+.cursiva {
+  font-style: italic;
+}

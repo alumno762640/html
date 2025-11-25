@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario pago</title>
+    <link rel="stylesheet" href="resources/css/estilo.css" />
+    <link rel="icon" href="resources/img/azarquiel.ico" type="image/x-icon">
+    <link rel="stylesheet" href="resources/css/stackoverflow-dark.min.css">
+    <link rel="stylesheet" href="resources/css/formpago.css">
+    <link rel="stylesheet" href="resources/css/formularioestilo.css"/>
+    <script src="resources/js/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+        </header>
+        <main>
+            <nav>
+                <ul class="menu">
+                    <li class="menuitem"><a href="index.html">Home</a></li>
+                    <li class="menuitem"><a href="texto.html">Elementos de texto</a></li>
+                    <li class="menuitem"><a href="enlaces.html">Hipervinculos</a></li>
+                    <li class="menuitem"><a href="tablas.html">Tablas</a></li>
+                    <li class="menuitem"><a href="multimedia.html">Multimedia</a></li>
+                    <li class="menuitem"><a href="formularios.html">Formularios</a></li>
+                    <li class="menuitem"><a href="formpago.html">Formulario de pago</a></li>
+                    <li class="menuitem"><a href="formhtml5.html">Form html5</a></li>
+                </ul>
+            </nav>
+            <div class="content">
+            <div class="caja">
+                <h1>Formulario de pago</h1>
+  <p>Los campos obligatorios van seguidos de*.</p>
+                <h2>Información de contacto</h2>
+                <fieldset>
+      <legend>Título</legend>
+      <ul>
+        <li>
+          <label for="title_1">
+            <input type="radio" id="title_1" name="title" value="A" />
+            Rey
+          </label>
+        </li>
+        <li>
+          <label for="title_2">
+            <input type="radio" id="title_2" name="title" value="K" />
+            Reina
+          </label>
+        </li>
+        <li>
+          <label for="title_3">
+            <input type="radio" id="title_3" name="title" value="Q" />
+            Bufón
+          </label>
+        </li>
+      </ul>
+    </fieldset>
+    <p>
+      <label for="name">Nombre *:</label>
+      <input type="text" id="name" name="username" required />
+    </p>
+    <p>
+      <label for="mail">Correo electrónico *:</label>
+      <input type="email" id="mail" name="user-mail" required />
+    </p>
+    <p>
+      <label for="pwd">Contraseña *:</label>
+      <input type="password" id="pwd" name="password" required />
+    </p>
+  </section>
+  <section>
+    <h2>Información de pago</h2>
+    <p>
+      <label for="card">
+        <span>Tipo de tarjeta:</span>
+      </label>
+      <select id="card" name="user-card">
+        <option value="visa">Visa</option>
+        <option value="mc">Mastercard</option>
+        <option value="amex">American Express</option>
+      </select>
+    </p>
+    <p>
+      <label for="number">Número de tarjeta*:</label>
+      <input type="tel" id="number" name="card-number"/>formato válido 9999-9999-9999-9999
+    </p>
+    <p>
+      <label for="expiration">Fecha de caducidad*:</label>
+      <input
+        type="date"
+        id="expiration"
+        required
+        placeholder="dd/mm/aaaa"
+        pattern="^(0[1-9]|1[0-2])\/([0-9]{2})$"/>
+    </p>
+  </section>
+  <section>
+    <p><button type="submit">Validar el pago</button></p>
+  </section>
+</form>
+    </div>
+        <div class="caja" style="margin-top:-35px;">
+        <fieldset>
+      <legend>Choose all the vegetables you like to eat</legend>
+      <ul>
+        <li>
+          <label for="title_1">
+            <input type="checkbox" id="title_1" name="title" value="A" checked />
+            Carrots
+          </label>
+        </li>
+        <li>
+          <label for="title_2">
+            <input type="checkbox" id="title_2" name="title" value="K" />
+            Peas
+          </label>
+        </li>
+        <li>
+          <label for="title_3">
+            <input type="checkbox" id="title_3" name="title" value="Q" />
+            Cabbage
+          </label>
+        </li>
+      </ul>
+    </fieldset>
+    </div>
+    </div>
+
+        </main>
+        <footer>
+            <h2>&copy;VS1ASIR 2025</h2>
+        </footer>
+    </div>
+
+</body>
+
+</html>

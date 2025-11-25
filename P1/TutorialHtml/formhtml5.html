@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario html5</title>
+    <link rel="stylesheet" href="resources/css/estilo.css"/>
+    <link rel="icon" href="resources/img/azarquiel.ico" type="image/x-icon">
+    <link rel="stylesheet" href="resources/css/stackoverflow-dark.min.css">
+    <script src="resources/js/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+        </header>
+        <main>
+            <nav>
+                <ul class="menu">
+                    <li class="menuitem"><a href="index.html">Home</a></li>
+                    <li class="menuitem"><a href="texto.html">Elementos de texto</a></li>
+                    <li class="menuitem"><a href="enlaces.html">Hipervinculos</a></li>
+                    <li class="menuitem"><a href="tablas.html">Tablas</a></li>
+                    <li class="menuitem"><a href="multimedia.html">Multimedia</a></li>
+                    <li class="menuitem"><a href="formularios.html">Formularios</a></li>
+                    <li class="menuitem"><a href="formpago.html">Formulario de pago</a></li>
+                    <li class="menuitem"><a href="formhtml5.html">Form html5</a></li>
+                </ul>
+            </nav>
+            <div class="content">
+              <h1 class="azulcobalto centrar">Controles HTML5</h1>
+  <form>
+    <label>Email:
+      <input type="email" placeholder="Dirección de correo">
+    </label>
+    <br><br>
+    <label>Url:
+      <input type="url">
+    </label>
+    <br><br>
+    <label>Fecha
+      <input type="date">
+    </label>
+    <br><br>
+    <label>Hora
+      <input type="time">
+    </label>
+    <br><br>
+    <label>Fecha y hora cita
+      <input type="datetime-local">
+    </label>
+    <br><br>
+    <label>Mes
+      <input type="month">
+    </label>
+    <br><br>
+    <label>Semana
+      <input type="week">
+    </label>
+    <br><br>
+    <label>Telefono
+      <input type="tel">
+    </label>
+    <br><br>
+    <label>Número
+      <input type="number">
+    </label>
+    <br><br>
+    <label for="rango">Rango </label>
+<input
+  type="range"
+  name="rango"
+  id="rango"
+  min="0"
+  max="100"
+  step="1"
+  value="50"/>
+<output class="rango-output" for="rango"></output> <script>const rango = document.querySelector("#rango");
+const output = document.querySelector(".rango-output");
+
+output.textContent = rango.value;
+
+rango.addEventListener("input", () => {
+  output.textContent = rango.value;
+});</script>
+    <br><br>
+    <label>Color
+      <input style="border-radius:4px;" type="color" value="#000000">
+    </label>
+    <br><br>
+    <label>Búsqueda
+      <input type="search">
+    </label>
+    <br><br>
+    <input style="border-radius:4px;" type="submit" value="Enviar">
+  </form>  
+            </div>
+
+        </main>
+        <footer>
+            <h2>&copy;VS1ASIR 2025</h2>
+        </footer>
+    </div>
+
+</body>
+
+</html>

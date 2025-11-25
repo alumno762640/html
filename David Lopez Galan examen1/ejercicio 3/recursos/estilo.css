@@ -1,0 +1,50 @@
+html{
+    font-family:sans-serif;
+}
+
+.container{
+    width: 70%;
+    margin:0 auto;
+}
+
+header{
+    padding: 10px 0;
+    text-align: center;
+}
+
+div.contenido{
+    background:#ebe9e6;
+    text-align:center;
+    padding-bottom:3em;
+    padding-top:1em;
+}
+form{
+    width:60%;
+    margin:0 auto;
+}
+
+h1{
+    font-size: 2.5em;
+    color: goldenrod;
+    text-align:center;
+}
+p{
+    text-align:center;
+    font-size:1.5em;
+}
+legend{
+    margin-top:1em;
+}
+input{
+    margin-top:1em;
+}
+button{
+    text-align:center;
+    font-size:1,25em;
+    padding-top:5px;
+    padding-bottom:5px;
+    padding-right:10px;
+    padding-left:10px;
+    border-radius:5px;
+    border-color:lightgray;
+}

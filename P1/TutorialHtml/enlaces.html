@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hipervínculos</title>
+    <link rel="stylesheet" href="resources/css/estilo.css">
+    <link rel="icon" href="resources/img/azarquiel.ico" type="image/x-icon">
+    <link rel="stylesheet" href="resources/css/stackoverflow-dark.min.css">
+    <script src="resources/js/highlight.min.js"></script>
+    <script>
+        hljs.highlightAll();
+    </script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+        </header>
+        <main>
+            <nav>
+                <ul class="menu">
+                    <li class="menuitem"><a href="index.html">Home</a></li>
+                    <li class="menuitem"><a href="texto.html">Elementos de texto</a></li>
+                    <li class="menuitem"><a href="enlaces.html">Hipervínculos</a></li>
+                    <li class="menuitem"><a href="tablas.html">Tablas</a></li>
+                    <li class="menuitem"><a href="multimedia.html">Multimedia</a></li>
+                    <li class="menuitem"><a href="formularios.html">Formularios</a></li>
+                    <li class="menuitem"><a href="formpago.html">Formulario de pago</a></li>
+                    <li class="menuitem"><a href="formhtml5.html">Form html5</a></li>
+                </ul>
+            </nav>
+            <div class="content">
+                <h1 class="azulcobalto centrar">Creación de hipervínculos</h1>
+                <h2 class="azulcobalto" style="margin-top:32px;">¿Que es un hipervínculo?</h2>
+                <p>
+                    Los hipervínculos nos permiten vincular documentos a otros documentos o recursos, vincular a partes específicas de documentos o hacer que esos elementos estén disponibles en una dirección web. Prácticamente cualquier contenido web se puede convertir en un enlace, al pulsarlo (derivarlo), el navegador lo dirige a la web o a una parte concreta (URL).
+                </p>
+                <p>
+                    Una URL, Localizador uniforme de de recursos puede apuntar a archivos HTML, archivos de texto, imágenes, documentos de texto, archivos de audio, vídeo, o cualquier cosa que se pueda mostrar en la web. Si el navegador no sabe como manejar el archivo, te preguntará si lo quieres abrir (en cuyo caso se abrirá la aplicación para transferirlo a la aplicación instalada en el dispositivo) o si lo quieres descargar (y en cuyo caso podrás copiarte de él más tarde).
+                </p>
+                <h2 class="azulcobalto" style="margin-top:32px;">Anatomía de un enlace</h2>
+                <p>
+                    Un enlace básico se crea incluyendo el texto o cualquier otro contenido que queramos convertir en un enlace dentro del elemento <span class="etiqueta">&lt;a&gt;</span>, proporcionando a través del atributo <span class="etiqueta">href</span> la dirección web que queremos enlazar. Ejemplo de enlace para crear un hipervínculo al logo del sitio web de nuestro instituto es:<br>
+                    <span class="seminegrita">http://www.ies-azarquiel.es/images/logosazarquiel/logoiesfseif.png</span>
+                </p>
+                <p>
+                    El atributo <span class="etiqueta">title</span> permite añadir información adicional sobre el enlace, como por ejemplo el tipo de información contenida en la página. Podemos añadir este atributo para completar la información. El atributo <span class="etiqueta">target</span> nos permite especificar si el hipervínculo se abrirá en una pestaña nueva <span class="etiqueta">target="_blank"</span>.
+                </p>
+                <p>
+                    El código que permite crear un hipervínculo a la imagen corporativa de nuestro instituto, cuya url hemos mencionado sería:
+                </p>
+                <pre><code class="language-html">&lt;a href="http://www.ies-azarquiel.es/images/logosazarquiel/logoiesfseif.png"
+   title="Imagen corporativa del I.E.S Azarquiel"
+   target="_blank"&gt;Logo del I.E.S. Azarquiel&lt;/a&gt;
+</code></pre>
+                <p>
+                    Prueba su funcionamiento pulsando en el siguiente hipervínculo:<br>
+                    <a class="especial enlaceexterno" href="http://www.ies-azarquiel.es/images/logosazarquiel/logoiesfseif.png"
+                        title="Imagen corporativa del I.E.S Azarquiel"
+                        target="_blank">Logo del I.E.S. Azarquiel <img class="logo" src="resources/img/simbolos/external.e091ac5d.svg" alt=""></a>
+                </p>
+                <h2 class="azulcobalto" style="margin-top:32px;">Convertir bloques de contenido en enlaces</h2>
+                <p>
+                    Podemos convertir cualquier contenido en enlace, incluso elementos de bloque y elementos en línea. Por ejemplo: si queremos convertir una imagen en un hipervínculo, usaremos un <span class="etiqueta">&lt;a&gt;</span> encerrando la imagen.<br>
+                    Usamos la referencia a la imagen de nuestro instituto para convertirla en un enlace a su web: http://www.ies-azarquiel.es
+                </p>
+                <pre><code class="language-html">&lt;a href="http://www.ies-azarquiel.es" title="Sitio web del I.E.S. Azarquiel"
+   target="_blank"&gt;
+   &lt;img src="http://www.ies-azarquiel.es/images/logosazarquiel/logoiesfseif.png"
+   alt="Logo I.E.S Azarquiel" width="200"&gt;
+&lt;/a&gt;
+</code></pre>
+                <p>
+                    <a href="http://www.ies-azarquiel.es" title="Sitio web del I.E.S. Azarquiel"
+                        target="_blank">
+                        <img src="http://www.ies-azarquiel.es/images/logosazarquiel/logoiesfseif.png"
+                            alt="Logo I.E.S Azarquiel" width="200">
+                    </a>
+                </p>
+                <h2 class="azulcobalto" style="margin-top:32px;">Urls y rutas</h2>
+                <p>
+                    Una localizadora uniforme de recursos (URL, de las iniciales en inglés de «Uniform Resource Locator») es simplemente una secuencia de caracteres de texto que define dónde está situado algo en la web. Por ejemplo, la página de Mozilla está ubicada en <span class="seminegrita">https://www.mozilla.org/es-ES/</span>.
+                </p>
+                <p>
+                    Las URLs utilizan rutas para encontrar los archivos. Las rutas especifican dónde se encuentra el archivo que busca dentro del sistema de archivos.
+                </p>
+                <p>
+                    Al descomprimir el archivo que se suministra como guía en el enunciado de esta práctica, se crea la estructura de directorios que soporta este sitio web en construcción.<br>
+                    El directorio raíz se asume si el archivo index.html que suele ser el punto de entrada a un sitio web.
+                </p>
+                <p>
+                    Si queremos enlazar recursos (imágenes, hojas, pdfs, etc) que estén en el mismo nivel de la página desde la que estamos trabajando, basta con poner el nombre del archivo, por ejemplo si la hoja de estilos se llama estilo.css y está en el mismo directorio que el archivo index.html, basta con poner la siguiente referencia en la cabecera de la página.
+                </p>
+                <pre><code class="language-html">&lt;a href="texto.html"&gt;Texto&lt;/a&gt;
+</code></pre>
+                <p>
+                    <span class="seminegrita">Bajando por la estructura de directorios:</span> Creamos una carpeta a la que llamaremos "pdf" y situemos dentro de ella una copia del horario de grupo que puedes encontrar en el enunciado de la práctica, en la plataforma classroom. A continuación vamos a crear un hipervínculo para que al pulsar sobre él muestre el archivo horarioVS1ASIR.pdf en una pestaña nueva.
+                </p>
+                <pre><code class="language-html">&lt;a href="pdfs/HorarioVS1ASIR.pdf" title="Horario del grupo VS1ASIR"
+   target="_blank"&gt;Ver horario&lt;/a&gt;
+</code></pre>
+                <a class="especial enlaceexterno" href="resources/img/HorarioVS1ASIR2025.pdf" title="Horario del grupo VS1ASIR"
+                    target="_blank">Ver horario <img class="logo" src="resources/img/simbolos/external.e091ac5d.svg" alt=""></a>
+                <p>
+                    Si queremos que al pulsar sobre el hipervínculo se inicie la descarga del archivo de forma automática, el enlace apuntará a la carpeta que contiene el recurso y especificaremos el recurso a descargar mediante el atributo download. El enlace rescrito quedaría:
+                </p>
+                <pre><code class="language-html">&lt;a href="pdfs/HorarioVS1ASIR.pdf" download
+   title="Horario del grupo VS1ASIR" target="_blank"&gt;Descargar Horario VS1ASIR&lt;/a&gt;
+</code></pre>
+                <a href="resources/img/HorarioVS1ASIR2025.pdf" download
+                    title="Horario del grupo VS1ASIR" target="_blank">Descargar Horario VS1ASIR</a>
+                <p>
+                    <span class="seminegrita">Subiendo por la estructura de directorios:</span> Hay veces que también necesitamos subir en la estructura de directorios para direccionar un recurso.<br>
+                    Un ejemplo lo tenemos en la hoja de estilos, donde hemos usado la siguiente propiedad asociada al header: <code class="language-html">background-image: url(../img/html5.png);</code>
+                </p>
+                <p>
+                    Con ../ subimos un nivel en el árbol de directorios, desde estilo.css a la carpeta css, desde ahí con /img nos posicionamos en la carpeta img para acceder a la imagen html5.png.
+                </p>
+                <h2 class="azulcobalto" style="margin-top:32px;">Hipervínculo hacia una zona específica de un documento</h2>
+                <p>
+                    Vamos a crear un hipervínculo que nos permita situarnos en el apartado "Anatomía de un enlace". Para ello hay que asignar previamente un atributo id al elemento hacia el que apuntamos. Lo hacemos así:
+                </p>
+                <pre><code class="language-html">&lt;h2 id="anatomiaEnlace" class="azulcobalto"&gt;Anatomía de un enlace&lt;/h2&gt;
+</code></pre>
+                <a href="enlaces.html#anatomiaEnlace" title="Anatomía de un enlace">Ir a anatomía de un enlace</a>
+                <h2 class="azulcobalto" style="margin-top:32px;">Urls absolutas y relativas</h2>
+                <p>
+                    Dos términos que se encuentran en la Web son URL absoluta y URL relativa:
+                </p>
+                <p>
+                    <span class="seminegrita">URL absoluta:</span> Hace referencia a una dirección definida por su ubicación absoluta en la web, esta incluye el protocolo, el nombre del dominio y la cadena de consulta<br>
+                    <span class="seminegrita">http://host:port/path/queryString#fragment</span>
+                </p>
+                <p>
+                    La queryString (cadena de consulta) permite enviar información adicional al servidor de forma que este construya la página con un contenido que depende de la información que es enviada a través de esa cadena de consulta.<br>
+                    Las páginas web construidas de esta forma se denominan <span class="seminegrita">páginas web dinámicas</span> puesto que su contenido cambia dependiendo de los parámetros de consulta. La cadena de consulta está formada por ejemplo de la forma variable1=valor1&variable2=valor2&...&variableN=valorN
+                </p>
+                Ejemplo: <br>
+                <span class="seminegrita">http://delphos.jccm.es/delphos/portaldelphos/operacion-consultaformacion?online=12345</span>
+                <p>
+                    Esta URL usa la cadena de consulta para informar al servidor de qué es lo que quiere llevar a cabo el usuario (en este caso consultar un ciclo) e ilumina o consulta el caso que el id es online es 12345
+                </p>
+                <p>
+                    Las páginas de inicio de un sitio web (típicamente index.html, index.php, index.jsp) a veces pueden ser publicadas por los servidores por defecto buscan el directorio raíz en donde se encuentra uno de esos nombres para servir. Puede ser útil para acceder a secciones especiales mediante políticas de uso del servidor web que usamos.
+                </p>
+                <p>
+                    Puedes comprobarlo: Mostrando el navegador embebido que carga visual el sitio cloud. Una vez en el sitio que estamos realizando, si escribes en la barra de direcciones: http://127.0.0.1:5500/ verás que la página que se muestra es la index.html.
+                </p>
+                <p>
+                    <span class="seminegrita">Una URL relativa:</span> Hace referencia a una dirección que depende de la posición del archivo desde donde se utiliza — son las que vimos en la sección anterior.
+                </p>
+                        <a href="#top" id="arrow-inicio">
+            <img align="right" src="resources/img/arrow.png" alt="Ir al inicio" title="Ir al inicio" />
+        </a>
+            </div>
+        </main>
+        <footer>
+            &copy;VS1ASIR 2024
+        </footer>
+    </div>
+</body>
+</html>

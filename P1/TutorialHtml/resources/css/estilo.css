@@ -1,0 +1,150 @@
+html {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1 {
+    margin: 0;
+    padding: 0;
+}
+code {
+    margin:0 auto;
+    width: 750px;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background: #f6f7fa;
+}
+.container {
+    width: 1024px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 0 8px #e0e0e0;
+}
+header {
+    background-image: url(../img/html5.png);
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+header img {
+    position: absolute;
+    left: 50%;
+    top: 30px;
+    transform: translateX(-50%);
+    box-shadow: 0 2px 8px #013A5B33;
+}
+footer {
+    text-align: center;
+    background-color: #013A5B;
+    color: rgb(242, 241, 253);
+    width: 1024px;
+    margin: 0 auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 1.1em;
+    letter-spacing: 1px;
+}
+main {
+    background-color: rgb(242, 241, 253);
+    display: flex;
+}
+nav {
+    flex: 0 0 200px;
+}
+.content {
+    flex: 1;
+    padding: 24px 28px 24px 28px;
+}
+ul.menu,
+li.menuitem {
+    padding: 0;
+    margin: 0;
+}
+
+li.menuitem {
+    list-style-type: none;
+    background-color: aliceblue;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid rgb(139, 25, 25);
+    font-size: 18px;
+}
+li.menuitem a{
+    color: rgba(2, 2, 97, 0.753);
+}
+li.menuitem:hover{
+    background-color: rgba(2, 2, 97, 0.753);
+    color: aliceblue;
+}
+li.menuitem:hover a{
+    color: aliceblue;
+}
+.centrar {
+    text-align: center;
+}
+a {
+    text-decoration: none;
+}
+a.especial {
+    color: #d32f2f;
+    font-size: 1.15em;
+    font-weight: bold;
+}
+a.especial:hover {
+    text-decoration: underline;
+}
+.azulcobalto {
+    color: cornflowerblue;
+}
+.etiqueta {
+    color: #d32f2f;
+    font-weight: bold;
+}
+.etiquetatitulo {
+    color: rgb(3, 62, 172);
+}
+.seminegrita {
+    font-weight: 500;
+}
+.logo {
+    width: 16px;
+    vertical-align: middle;
+    margin-left: 2px;
+}
+.enlaceexterno {
+    padding-right: 2px;
+}
+pre {
+    color: #f7f7ff;
+    padding: 10px;
+    margin: 14px 0;
+    overflow-x: auto;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.w-75 {
+    width: 75%;
+}
+
+.w-50 {
+    width: 50%;
+}
+
+.fondodinosaurio{
+    background-image: url(../img/dinosaur.jpg);
+}
+
+.fondodinosaurio2{
+    background-image: url(../img/dinosaur.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 200px;
+}
+
+

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3</title>
+    <link rel="stylesheet" href="recursos/estilo.css">
+</head>
+   <div class="container">
+    <header><img src="recursos/imagenes/logoiesfseif.png" alt="logoazarquiel"></header>
+    <div class="contenido">
+    <h1>Elecciones al consejo escolar 2025</h1>
+    <p>Marca un máximo de tres alumnos para representarte en el Consejo Escolar</p>
+    <form action="http://www.ies-azarquiel.es/votacionconsejo/controlador.php" method="post">
+
+        <fieldset>
+            <legend align="left"><strong>Realice su votación</strong></legend> <br> <br>
+            <label for="nie">N.I.E.:</label>
+            <input type="text" id="nie" placeholder="Número de Identificación Escolar"> <br>
+            <label for="password">Pasword.:</label>
+            <input type="password" id="password"> <br>
+            <input type="checkbox" name="candidato" id="AnaA" value="01234567">
+            <label for="AnaA">Agudo Gómez, Ana</label> <br>
+            <input type="checkbox" name="candidato" id="JorgeP" value="12345678">
+            <label for="JorgeP">Peinado Mencía, Jorge</label> <br>
+            <input type="checkbox" name="candidato" id="LuisR" value="23456789">
+            <label for="LuisR">Ruíz López, Luis</label> <br>
+            <input type="checkbox" name="candidato" id="MariaS" value="234567890">
+            <label for="MariaS">Sánchez Agudo, María</label> <br>
+            <input type="checkbox" name="candidato" id="LuciaT" value="45678901">
+            <label for="LuciaT">Torres García, Lucía</label> <br>
+            <button type="submit">Votar</button>
+        </fieldset>
+        <legend>Gracias por su colaboración</legend>
+
+    </form>
+    </div>
+   </div>
+</div>
+</body>
+</html>
